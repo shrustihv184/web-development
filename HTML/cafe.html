@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish Cafe</title>
+</head>
+<body>
+    <marquee>Welcome to Irish Cafe — fresh coffee every day!</marquee>
+
+    <dialog open>Welcome! Come in and have a nice day.</dialog>
+
+    <h1>Irish Cafe</h1>
+    <p><mark>Fresh coffee, snacks, and desserts</mark></p>
+
+    <a href="#menu">See our menu</a> |
+    <a href="#reservation">Make a reservation</a>
+    <hr>
+
+    <h2 id="menu">Our Menu</h2>
+    <img src="02GraphicalTag/pexels-dariogarcia-6068717.jpg"
+         alt="Cafe item" width="300" height="200">
+
+    <ul>
+        <li>Cappuccino — ₹120</li>
+        <li>Cold coffee — ₹150</li>
+        <li>Chocolate cake — ₹100</li>
+    </ul>
+
+    <h3>Today's special</h3>
+    <p>
+        <abbr title="Maximum Retail Price">MRP</abbr>:
+        <del>₹180</del> <ins>₹150</ins><br>
+        <small>Prices include taxes.</small>
+    </p>
+
+    <p>
+        <em>Order before
+            <time datetime="2026-12-31">8:00 PM</time>.
+        </em>
+    </p>
+
+    <ol>
+        <li>Choose an item</li>
+        <li>Place your order</li>
+        <li>Enjoy your food</li>
+    </ol>
+
+    <details>
+        <summary>Opening hours</summary>
+        <p>Monday to Sunday, 8:00 AM to 10:00 PM.</p>
+    </details>
+
+    <p>Tables booked: <progress value="6" max="10">6 of 10</progress></p>
+    <p>Customer rating: <meter value="4.5" min="0" max="5">4.5 out of 5</meter></p>
+
+    <hr>
+    <h2 id="reservation">Reservation Form</h2>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required><br>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" placeholder="Phone number"><br>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date"><br>
+
+        <label for="guests">Number of guests:</label>
+        <input type="number" id="guests" min="1" max="10"><br>
+
+        <label for="food">Choose an item:</label>
+        <select id="food">
+            <option selected disabled>Choose food</option>
+            <option>Cappuccino</option>
+            <option>Cold coffee</option>
+            <option>Chocolate cake</option>
+        </select><br>
+
+        <label for="cake-photo">Upload a cake idea:</label>
+        <input type="file" id="cake-photo"><br>
+
+        <label for="cake-color">Choose a cake color:</label>
+        <input type="color" id="cake-color"><br>
+
+        <label for="member-pin">Member PIN:</label>
+        <input type="password" id="member-pin"><br>
+
+        <label>
+            <input type="checkbox"> I agree to the cafe rules
+        </label><br>
+
+        <label for="feedback">Feedback:</label><br>
+        <textarea id="feedback" rows="3" cols="35"></textarea><br>
+
+        <button type="submit">Send reservation</button>
+        <button type="button" disabled>Online payment coming soon</button>
+    </form>
+
+    <hr>
+    <h2>Media and Location</h2>
+
+    <audio controls>
+        <source src="cafe-audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <video width="300" height="200" controls>
+        <source src="cafe-tour.mp4" type="video/mp4">
+    </video>
+
+    <iframe
+        title="Cafe location map"
+        src="https://www.google.com/maps?q=your+cafe+address&output=embed"
+        width="300" height="200">
+    </iframe>
+</body>
+</html>
